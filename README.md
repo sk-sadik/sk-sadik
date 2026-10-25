@@ -40,7 +40,7 @@
 
 ## 🛠️ Technologies & Tools
 
-### 💻 Programming Languages
+### 💻 Programming Languages:
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,js,c,html,css" alt="Programming languages" />
