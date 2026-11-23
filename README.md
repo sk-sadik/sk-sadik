@@ -46,7 +46,7 @@
   <img src="https://skillicons.dev/icons?i=python,java,js,c,html,css" alt="Programming languages" />
 </p>
 
-### 🌐 Web Development & Databases
+### 🌐 Web Development and Databases
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql" alt="Web development and databases" />
