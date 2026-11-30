@@ -34,7 +34,7 @@
 * 💻 Building web applications and exploring full-stack development.
 * 🌱 Strengthening my skills in Java, Python, JavaScript, backend development, and AI/ML.
 * 🧩 Enjoy solving practical problems and turning ideas into useful applications.
-* 🎯 Working towards becoming a skilled software developer and AI engineer.
+* 🎯 Working towards becoming a professional and skilled software developer and AI engineer.
 
 ---
 
